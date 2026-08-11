@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IPYNB checkpoints
+.ipynb_checkpoints/
+
+# Data directory (avoid uploading large datasets to GitHub)
+datasets/
+pydata-book-3rd-edition/
+scratch/
+
+# OS files
+.DS_Store
+Thumbs.db

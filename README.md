@@ -1,0 +1,118 @@
+# 📚 Active Learning: Python for Data Analysis
+
+Hệ thống notebook học tập tương tác cho cuốn **"Python for Data Analysis" 3rd Edition** của Wes McKinney.
+
+---
+
+## 🎯 Triết lý học tập
+
+Hệ thống này áp dụng phương pháp **Active Learning 5 tầng** — thay vì chỉ đọc sách rồi chạy code (passive learning), bạn sẽ được thử thách ở nhiều mức độ để ghi nhớ sâu và ứng dụng được ngay.
+
+---
+
+## 🏗️ Cấu trúc mỗi chương
+
+Mỗi notebook `chXX_active.ipynb` gồm 5 tầng:
+
+| Tầng | Biểu tượng | Nội dung | Bạn sẽ làm gì |
+|:---:|:---:|---|---|
+| 1 | 📖 | **Lý thuyết cốt lõi** | Đọc tóm tắt, xem bảng so sánh, nắm thuật ngữ |
+| 2 | 💻 | **Code minh họa** | Chạy code, đọc comment tiếng Việt, quan sát output |
+| 3 | 🧪 | **Thí nghiệm tương tác** | Tự viết code hoàn thiện, dự đoán output |
+| 4 | 🏋️ | **Bài tập thực chiến** | Phân tích dataset Kaggle thực tế |
+| 5 | 📝 | **Flashcard & Tự đánh giá** | Trả lời câu hỏi ôn tập, check kiến thức |
+
+---
+
+## ⏰ Lộ trình học đề xuất (30-60 phút/ngày)
+
+Mỗi chương nên được chia thành **3-4 buổi học**:
+
+```
+📅 Ngày 1: Đọc lý thuyết + chạy code minh họa (Tầng 1-2)
+📅 Ngày 2: Làm thí nghiệm tương tác (Tầng 3)
+📅 Ngày 3: Làm bài tập thực chiến (Tầng 4)
+📅 Ngày 4: Tự đánh giá + ôn lại (Tầng 5)
+```
+
+> 💡 **Mẹo:** Mở `progress_tracker.ipynb` để theo dõi tiến độ qua từng chương!
+
+---
+
+## 📁 Cấu trúc thư mục
+
+```
+active_learning/
+├── ch03_active.ipynb        ← Chương học (3→13)
+├── ch04_active.ipynb
+├── ...
+├── ch13_active.ipynb
+│
+├── mini_projects/           ← Dự án tổng hợp sau mỗi cụm chương
+│   ├── mp01_numpy_cruncher.ipynb
+│   ├── mp02_data_explorer.ipynb
+│   ├── mp03_cleaning_pipeline.ipynb
+│   ├── mp04_visual_analytics.ipynb
+│   └── mp05_capstone.ipynb
+│
+├── cheatsheets/             ← Bảng tra cứu nhanh
+│   ├── ch03_cheatsheet.md
+│   └── ...
+│
+├── datasets/
+│   └── kaggle/              ← Dataset Kaggle (cần tải về)
+│
+└── progress_tracker.ipynb   ← Theo dõi tiến độ
+```
+
+---
+
+## 🗺️ Lộ trình các chương + Mini Projects
+
+```
+Ch03 (Python cơ bản) ─┐
+                       ├──▶ 🏆 Mini Project 1: NumPy Data Cruncher
+Ch04 (NumPy)         ─┘
+
+Ch05 (pandas)        ─┐
+                       ├──▶ 🏆 Mini Project 2: Data Explorer Dashboard
+Ch06 (Đọc/ghi data) ─┘
+
+Ch07 (Làm sạch)     ─┐
+                       ├──▶ 🏆 Mini Project 3: Data Cleaning Pipeline
+Ch08 (Wrangling)     ─┘
+
+Ch09 (Visualization) ─┐
+                       ├──▶ 🏆 Mini Project 4: Visual Analytics Report
+Ch10 (GroupBy)       ─┘
+
+Ch11 (Time Series)   ─┐
+Ch12 (Modeling)       ├──▶ 🏆 Mini Project 5: Capstone End-to-End
+Ch13 (Case Studies)  ─┘
+```
+
+---
+
+## 🚀 Bắt đầu
+
+1. Đảm bảo đã cài Python 3.10+ và Jupyter Notebook/Lab
+2. Cài các thư viện cần thiết:
+   ```bash
+   pip install numpy pandas matplotlib seaborn statsmodels scikit-learn lxml openpyxl tables
+   ```
+3. Tải dataset Kaggle cần thiết (xem hướng dẫn trong từng chương)
+4. Mở `ch03_active.ipynb` và bắt đầu học!
+
+---
+
+## 📖 Quy ước trong notebook
+
+- **Thuật ngữ kỹ thuật** được giữ nguyên tiếng Anh: DataFrame, Series, indexing, merge, groupby...
+- **Giải thích** bằng tiếng Việt
+- **`# TODO:`** = chỗ bạn cần tự viết code
+- **`<details>`** = click để xem gợi ý / đáp án (trong Jupyter, render khi chuyển sang Markdown mode)
+- **⭐⭐⭐** = độ khó bài tập (1-3 sao)
+
+---
+
+*Được tạo bởi Active Learning System — biến đọc sách thành trải nghiệm thực hành.*
