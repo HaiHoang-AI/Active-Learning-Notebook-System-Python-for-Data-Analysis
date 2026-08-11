@@ -50,13 +50,15 @@ active_learning/
 │
 ├── mini_projects/           ← Dự án tổng hợp sau mỗi cụm chương
 │   ├── mp01_numpy_cruncher.ipynb
-│   ├── mp02_data_explorer.ipynb
-│   ├── mp03_cleaning_pipeline.ipynb
-│   ├── mp04_visual_analytics.ipynb
-│   └── mp05_capstone.ipynb
+│   └── ...
 │
 ├── cheatsheets/             ← Bảng tra cứu nhanh
 │   ├── ch03_cheatsheet.md
+│   └── ...
+│
+├── generate/                ← Mã nguồn Python sinh notebook tự động (notebook generator)
+│   ├── notebook_helper.py
+│   ├── generate_ch03.py
 │   └── ...
 │
 ├── datasets/
