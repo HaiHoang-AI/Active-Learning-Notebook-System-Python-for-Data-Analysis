@@ -10,6 +10,26 @@ Hệ thống này áp dụng phương pháp **Active Learning 5 tầng** — tha
 
 ---
 
+## ☁️ Thực hành trực tuyến trên Google Colab
+
+Bạn có thể mở trực tiếp các chương học trên Google Colab bằng cách click vào nút dưới đây (không cần cài đặt môi trường trên máy):
+
+| Chương | Tên chương | Trạng thái / Link |
+|:---:|---|---|
+| **Ch03** | Cấu trúc dữ liệu, Hàm và File | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch03_active.ipynb) |
+| **Ch04** | NumPy cơ bản | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch04_active.ipynb) |
+| **Ch05** | Bắt đầu với pandas | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch05_active.ipynb) |
+| **Ch06** | Đọc/ghi dữ liệu | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch06_active.ipynb) |
+| **Ch07** | Làm sạch dữ liệu | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch07_active.ipynb) |
+| **Ch08** | Data Wrangling: Join, Combine, Reshape | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch08_active.ipynb) |
+| **Ch09** | Plotting & Visualization | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch09_active.ipynb) |
+| **Ch10** | Data Aggregation & Group Operations | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch10_active.ipynb) |
+| **Ch11** | Time Series | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch11_active.ipynb) |
+| **Ch12** | Modeling Libraries | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch12_active.ipynb) |
+| **Ch13** | Case Studies | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch13_active.ipynb) |
+
+---
+
 ## 🏗️ Cấu trúc mỗi chương
 
 Mỗi notebook `chXX_active.ipynb` gồm 5 tầng:
@@ -21,21 +41,6 @@ Mỗi notebook `chXX_active.ipynb` gồm 5 tầng:
 | 3 | 🧪 | **Thí nghiệm tương tác** | Tự viết code hoàn thiện, dự đoán output |
 | 4 | 🏋️ | **Bài tập thực chiến** | Phân tích dataset Kaggle thực tế |
 | 5 | 📝 | **Flashcard & Tự đánh giá** | Trả lời câu hỏi ôn tập, check kiến thức |
-
----
-
-## ⏰ Lộ trình học đề xuất (30-60 phút/ngày)
-
-Mỗi chương nên được chia thành **3-4 buổi học**:
-
-```
-📅 Ngày 1: Đọc lý thuyết + chạy code minh họa (Tầng 1-2)
-📅 Ngày 2: Làm thí nghiệm tương tác (Tầng 3)
-📅 Ngày 3: Làm bài tập thực chiến (Tầng 4)
-📅 Ngày 4: Tự đánh giá + ôn lại (Tầng 5)
-```
-
-> 💡 **Mẹo:** Mở `progress_tracker.ipynb` để theo dõi tiến độ qua từng chương!
 
 ---
 
@@ -104,26 +109,6 @@ Ch13 (Case Studies)  ─┘
    ```
 3. Tải dataset Kaggle cần thiết (xem hướng dẫn trong từng chương)
 4. Mở `ch03_active.ipynb` và bắt đầu học!
-
----
-
-## ☁️ Thực hành trực tuyến trên Google Colab
-
-Bạn có thể mở trực tiếp các chương học trên Google Colab bằng cách click vào nút dưới đây (không cần cài đặt môi trường trên máy):
-
-| Chương | Tên chương | Trạng thái / Link |
-|:---:|---|---|
-| **Ch03** | Cấu trúc dữ liệu, Hàm và File | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch03_active.ipynb) |
-| **Ch04** | NumPy cơ bản | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch04_active.ipynb) |
-| **Ch05** | Bắt đầu với pandas | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch05_active.ipynb) |
-| **Ch06** | Đọc/ghi dữ liệu | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch06_active.ipynb) |
-| **Ch07** | Làm sạch dữ liệu | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch07_active.ipynb) |
-| **Ch08** | Data Wrangling: Join, Combine, Reshape | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch08_active.ipynb) |
-| **Ch09** | Plotting & Visualization | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch09_active.ipynb) |
-| **Ch10** | Data Aggregation & Group Operations | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch10_active.ipynb) |
-| **Ch11** | Time Series | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch11_active.ipynb) |
-| **Ch12** | Modeling Libraries | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch12_active.ipynb) |
-| **Ch13** | Case Studies | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch13_active.ipynb) |
 
 ---
 
