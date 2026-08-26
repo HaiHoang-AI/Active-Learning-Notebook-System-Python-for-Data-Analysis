@@ -107,6 +107,26 @@ Ch13 (Case Studies)  ─┘
 
 ---
 
+## ☁️ Thực hành trực tuyến trên Google Colab
+
+Bạn có thể mở trực tiếp các chương học trên Google Colab bằng cách click vào nút dưới đây (không cần cài đặt môi trường trên máy):
+
+| Chương | Tên chương | Trạng thái / Link |
+|:---:|---|---|
+| **Ch03** | Cấu trúc dữ liệu, Hàm và File | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch03_active.ipynb) |
+| **Ch04** | NumPy cơ bản | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch04_active.ipynb) |
+| **Ch05** | Bắt đầu với pandas | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch05_active.ipynb) |
+| **Ch06** | Đọc/ghi dữ liệu | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch06_active.ipynb) |
+| **Ch07** | Làm sạch dữ liệu | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch07_active.ipynb) |
+| **Ch08** | Data Wrangling: Join, Combine, Reshape | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch08_active.ipynb) |
+| **Ch09** | Plotting & Visualization | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch09_active.ipynb) |
+| **Ch10** | Data Aggregation & Group Operations | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch10_active.ipynb) |
+| **Ch11** | Time Series | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch11_active.ipynb) |
+| **Ch12** | Modeling Libraries | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch12_active.ipynb) |
+| **Ch13** | Case Studies | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HaiHoang-AI/Active-Learning-Notebook-System-Python-for-Data-Analysis/blob/main/ch13_active.ipynb) |
+
+---
+
 ## 📖 Quy ước trong notebook
 
 - **Thuật ngữ kỹ thuật** được giữ nguyên tiếng Anh: DataFrame, Series, indexing, merge, groupby...
